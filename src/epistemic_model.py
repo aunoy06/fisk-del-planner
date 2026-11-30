@@ -47,27 +47,27 @@ def evaluate_atom(state: GameState, atom: Tuple[Any, ...]) -> bool:
     """
     Evaluate atomic propositions pi(s)(p) directly from GameState.
     Supported atoms:
-      - ("has", player_id, rank_idx, exact_count)
-      - ("has_at_least", player_id, rank_idx, min_count)
-      - ("pile_has", rank_idx, exact_count)
-      - ("pile_at_least", rank_idx, min_count)
-      - ("book_owner", rank_idx, player_id_or_none)
+      - ("atom", "has", player_id, rank_idx, exact_count)
+      - ("atom", "has_at_least", player_id, rank_idx, min_count)
+      - ("atom", "pile_has", rank_idx, exact_count)
+      - ("atom", "pile_at_least", rank_idx, min_count)
+      - ("atom", "book_owner", rank_idx, player_id_or_none)
     """
     pred = atom[1]
     if pred == "has":
-        _, player_id, rank_idx, count = atom
+        _, _, player_id, rank_idx, count = atom
         return state[player_id][rank_idx] == count
     if pred == "has_at_least":
-        _, player_id, rank_idx, min_count = atom
+        _, _, player_id, rank_idx, min_count = atom
         return state[player_id][rank_idx] >= min_count
     if pred == "pile_has":
-        _, rank_idx, count = atom
+        _, _, rank_idx, count = atom
         return state[4][rank_idx] == count
     if pred == "pile_at_least":
-        _, rank_idx, min_count = atom
+        _, _, rank_idx, min_count = atom
         return state[4][rank_idx] >= min_count
     if pred == "book_owner":
-        _, rank_idx, owner = atom
+        _, _, rank_idx, owner = atom
         return state[5][rank_idx] == owner
 
     raise ValueError(f"Unknown atomic proposition: {atom}")
