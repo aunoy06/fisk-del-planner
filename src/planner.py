@@ -11,6 +11,7 @@ from src.game_engine import (
     GameState,
     NUM_PLAYERS,
     NUM_RANKS,
+    apply_ask,
     get_valid_ranks_to_ask,
 )
 
@@ -152,6 +153,32 @@ def _evaluate_model_expectation(
     return expected_val
 
 
+def _successor_worlds(
+    source_worlds: List[GameState],
+    next_model: EpistemicModel,
+    agent_id: int,
+    target_idx: int,
+    rank_idx: int,
+) -> List[GameState]:
+    """
+    Worlds agent_id considers possible after asking target_idx for rank_idx:
+    the image of agent_id's own possible worlds under the move (every possible
+    draw on a 'Fisk!'). Restricting to these, rather than filtering next_model,
+    keeps out worlds where agent_id's own hand differs from what it knows.
+    """
+    successors: set = set()
+    for w in source_worlds:
+        if w[target_idx][rank_idx] > 0 or sum(w[4]) == 0:
+            successors.add(apply_ask(w, agent_id, target_idx, rank_idx)[0])
+        else:
+            for drawn in range(NUM_RANKS):
+                if w[4][drawn] > 0:
+                    successors.add(
+                        apply_ask(w, agent_id, target_idx, rank_idx, drawn_rank=drawn)[0]
+                    )
+    return sorted(s for s in successors if s in next_model.states)
+
+
 def _simulate_next_opponent_turn(
     model: EpistemicModel,
     equivalence_class_states: List[GameState],
@@ -224,17 +251,12 @@ def _best_move_and_value(
             m_hit = apply_epistemic_turn(
                 model, agent_id, target_idx, rank_idx, cards_transferred=True
             )
-            # Every world in m_hit reachable from hit_worlds
-            hit_candidates = [
-                s
-                for s in m_hit.states
-                if get_observation_signature(s, agent_id)[0][rank_idx]
-                > actual_state[agent_id][rank_idx]
-                or s[5][rank_idx] == agent_id
-            ]
+            hit_candidates = _successor_worlds(
+                hit_worlds, m_hit, agent_id, target_idx, rank_idx
+            )
             val_hit = _evaluate_model_expectation(
                 next_model=m_hit,
-                candidate_states=hit_candidates or list(m_hit.states),
+                candidate_states=hit_candidates,
                 agent_id=agent_id,
                 depth=depth,
                 leak_penalty=leak_penalty,
@@ -248,19 +270,13 @@ def _best_move_and_value(
             m_miss = apply_epistemic_turn(
                 model, agent_id, target_idx, rank_idx, cards_transferred=False
             )
-            # Every post-draw world consistent with agent_id's pre-draw hand
-            miss_candidates = [
-                s
-                for s in m_miss.states
-                if all(
-                    s[agent_id][r] >= actual_state[agent_id][r]
-                    or s[5][r] == agent_id
-                    for r in range(NUM_RANKS)
-                )
-            ]
+            miss_worlds = [w for w in possible_worlds if w[target_idx][rank_idx] == 0]
+            miss_candidates = _successor_worlds(
+                miss_worlds, m_miss, agent_id, target_idx, rank_idx
+            )
             val_miss = _evaluate_model_expectation(
                 next_model=m_miss,
-                candidate_states=miss_candidates or list(m_miss.states),
+                candidate_states=miss_candidates,
                 agent_id=agent_id,
                 depth=depth,
                 leak_penalty=leak_penalty,

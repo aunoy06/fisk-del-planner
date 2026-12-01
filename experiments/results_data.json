@@ -6,44 +6,44 @@
     "roles": [
       {
         "role": "Epistemic_d1_lp2",
-        "win_rate": 51.875,
-        "win_ci95": 9.619037278467994,
-        "avg_books": 1.6125,
-        "books_ci95": 0.20477773532802815,
-        "avg_move_ms": 183.62354738923
+        "win_rate": 50.0,
+        "win_ci95": 9.8618302663619,
+        "avg_books": 1.5875,
+        "books_ci95": 0.19936315537611002,
+        "avg_move_ms": 234.38796857657024
       },
       {
         "role": "Random_1",
-        "win_rate": 19.375,
-        "win_ci95": 7.291619409129562,
-        "avg_books": 0.9375,
-        "books_ci95": 0.15726353557087913,
-        "avg_move_ms": 0.010311702623012219
+        "win_rate": 18.125,
+        "win_ci95": 7.239330319926883,
+        "avg_books": 0.8875,
+        "books_ci95": 0.15590486185288477,
+        "avg_move_ms": 0.011934732135973479
       },
       {
         "role": "Random_2",
-        "win_rate": 18.75,
-        "win_ci95": 7.473021096169705,
-        "avg_books": 0.8375,
-        "books_ci95": 0.16882084541934167,
-        "avg_move_ms": 0.010091190587082598
+        "win_rate": 23.125,
+        "win_ci95": 8.350543357595877,
+        "avg_books": 0.925,
+        "books_ci95": 0.17701573269134344,
+        "avg_move_ms": 0.012282438848803683
       },
       {
         "role": "Random_3",
-        "win_rate": 10.0,
-        "win_ci95": 5.622108258102363,
-        "avg_books": 0.6125,
-        "books_ci95": 0.15784224418904116,
-        "avg_move_ms": 0.010575757496002498
+        "win_rate": 8.75,
+        "win_ci95": 5.450557398043533,
+        "avg_books": 0.6,
+        "books_ci95": 0.15037270153551344,
+        "avg_move_ms": 0.012210185477833547
       }
     ],
-    "avg_turns": 11.525,
+    "avg_turns": 11.6,
     "turn_cap_hits": 0,
-    "failed_asks": 349,
-    "post_leak_book_steals": 137,
-    "post_leak_steal_rate": 39.25501432664756,
-    "queen_inference_games": 49,
-    "queen_inference_rate": 61.25000000000001,
+    "failed_asks": 363,
+    "post_leak_book_steals": 143,
+    "post_leak_steal_rate": 39.39393939393939,
+    "queen_inference_games": 51,
+    "queen_inference_rate": 63.74999999999999,
     "sample_trajectories": {
       "total_worlds": [
         4674,
@@ -127,44 +127,44 @@
     "roles": [
       {
         "role": "Epistemic_d1_lp2",
-        "win_rate": 49.375,
-        "win_ci95": 10.089378658215812,
-        "avg_books": 1.5125,
-        "books_ci95": 0.17431238327217408,
-        "avg_move_ms": 121.98668189199235
+        "win_rate": 49.6875,
+        "win_ci95": 10.033448707142561,
+        "avg_books": 1.475,
+        "books_ci95": 0.1671245650799563,
+        "avg_move_ms": 210.59310464836847
       },
       {
         "role": "Heuristic_1",
-        "win_rate": 16.25,
-        "win_ci95": 6.924161970039535,
-        "avg_books": 0.95,
-        "books_ci95": 0.1739851586861304,
-        "avg_move_ms": 0.011301686590945537
+        "win_rate": 16.5625,
+        "win_ci95": 6.915583753745108,
+        "avg_books": 0.9375,
+        "books_ci95": 0.18887319937735467,
+        "avg_move_ms": 0.018212153159534734
       },
       {
         "role": "Heuristic_2",
-        "win_rate": 18.125,
-        "win_ci95": 7.843827190855239,
-        "avg_books": 0.775,
-        "books_ci95": 0.15583174145715503,
-        "avg_move_ms": 0.011953804262346872
+        "win_rate": 17.1875,
+        "win_ci95": 7.578713397162416,
+        "avg_books": 0.7875,
+        "books_ci95": 0.15075118867218246,
+        "avg_move_ms": 0.019624184626805527
       },
       {
         "role": "Heuristic_3",
-        "win_rate": 16.25,
-        "win_ci95": 7.349999999999999,
-        "avg_books": 0.7625,
-        "books_ci95": 0.16070453074674543,
-        "avg_move_ms": 0.012762826277401435
+        "win_rate": 16.5625,
+        "win_ci95": 7.1319379667375395,
+        "avg_books": 0.8,
+        "books_ci95": 0.16129444731353032,
+        "avg_move_ms": 0.02028783487658652
       }
     ],
-    "avg_turns": 11.275,
+    "avg_turns": 11.2625,
     "turn_cap_hits": 0,
-    "failed_asks": 353,
-    "post_leak_book_steals": 134,
-    "post_leak_steal_rate": 37.960339943342774,
-    "queen_inference_games": 40,
-    "queen_inference_rate": 50.0,
+    "failed_asks": 351,
+    "post_leak_book_steals": 144,
+    "post_leak_steal_rate": 41.02564102564102,
+    "queen_inference_games": 39,
+    "queen_inference_rate": 48.75,
     "sample_trajectories": {
       "total_worlds": [
         4674,
@@ -243,44 +243,44 @@
     "roles": [
       {
         "role": "Epistemic_d1_lp0",
-        "win_rate": 45.625,
-        "win_ci95": 10.194264567063735,
-        "avg_books": 1.4375,
-        "books_ci95": 0.17378852819345,
-        "avg_move_ms": 85.24626386797001
+        "win_rate": 51.5625,
+        "win_ci95": 10.103254015070489,
+        "avg_books": 1.5375,
+        "books_ci95": 0.1670108671519175,
+        "avg_move_ms": 138.7363831309502
       },
       {
         "role": "Heuristic_1",
-        "win_rate": 20.0,
-        "win_ci95": 7.7181030003525235,
-        "avg_books": 1.05,
-        "books_ci95": 0.17744444664618167,
-        "avg_move_ms": 0.012123349641549028
+        "win_rate": 15.9375,
+        "win_ci95": 6.877021998398412,
+        "avg_books": 0.925,
+        "books_ci95": 0.17354789949095187,
+        "avg_move_ms": 0.0184770951869601
       },
       {
         "role": "Heuristic_2",
-        "win_rate": 16.25,
-        "win_ci95": 7.553922193558066,
-        "avg_books": 0.725,
-        "books_ci95": 0.15188099105233008,
-        "avg_move_ms": 0.013042076095134589
+        "win_rate": 15.9375,
+        "win_ci95": 7.3056082963100275,
+        "avg_books": 0.7625,
+        "books_ci95": 0.14892567809124357,
+        "avg_move_ms": 0.018494608937888533
       },
       {
         "role": "Heuristic_3",
-        "win_rate": 18.125,
-        "win_ci95": 7.843827190855239,
-        "avg_books": 0.7875,
-        "books_ci95": 0.16239768931136575,
-        "avg_move_ms": 0.012376412707500352
+        "win_rate": 16.5625,
+        "win_ci95": 7.341919344947989,
+        "avg_books": 0.775,
+        "books_ci95": 0.1596847765070336,
+        "avg_move_ms": 0.01818143772249369
       }
     ],
-    "avg_turns": 11.5125,
+    "avg_turns": 11.3375,
     "turn_cap_hits": 0,
-    "failed_asks": 367,
-    "post_leak_book_steals": 139,
-    "post_leak_steal_rate": 37.87465940054496,
-    "queen_inference_games": 41,
-    "queen_inference_rate": 51.24999999999999,
+    "failed_asks": 360,
+    "post_leak_book_steals": 141,
+    "post_leak_steal_rate": 39.166666666666664,
+    "queen_inference_games": 39,
+    "queen_inference_rate": 48.75,
     "sample_trajectories": {
       "total_worlds": [
         4674,
@@ -359,44 +359,44 @@
     "roles": [
       {
         "role": "Epistemic_d2_lp2",
-        "win_rate": 52.8125,
-        "win_ci95": 9.938338273695711,
-        "avg_books": 1.5625,
-        "books_ci95": 0.1702549744621693,
-        "avg_move_ms": 405.82980281085685
+        "win_rate": 49.6875,
+        "win_ci95": 10.033448707142561,
+        "avg_books": 1.475,
+        "books_ci95": 0.16712456507995632,
+        "avg_move_ms": 376.13556737186764
       },
       {
         "role": "Heuristic_1",
-        "win_rate": 14.0625,
-        "win_ci95": 6.276257344150253,
-        "avg_books": 0.9375,
-        "books_ci95": 0.16846040551965943,
-        "avg_move_ms": 0.009846152542005446
+        "win_rate": 15.3125,
+        "win_ci95": 6.609412490168084,
+        "avg_books": 0.95,
+        "books_ci95": 0.1774444466461817,
+        "avg_move_ms": 0.01833756011782101
       },
       {
         "role": "Heuristic_2",
-        "win_rate": 15.9375,
-        "win_ci95": 7.3056082963100275,
-        "avg_books": 0.725,
+        "win_rate": 17.1875,
+        "win_ci95": 7.578713397162416,
+        "avg_books": 0.775,
         "books_ci95": 0.15188099105233008,
-        "avg_move_ms": 0.010266304383074621
+        "avg_move_ms": 0.01784569398570125
       },
       {
         "role": "Heuristic_3",
-        "win_rate": 17.1875,
-        "win_ci95": 7.375476679510281,
-        "avg_books": 0.775,
-        "books_ci95": 0.16344700685736926,
-        "avg_move_ms": 0.009921579897452733
+        "win_rate": 17.8125,
+        "win_ci95": 7.40631773055608,
+        "avg_books": 0.8,
+        "books_ci95": 0.16501998344657795,
+        "avg_move_ms": 0.018906842083915285
       }
     ],
-    "avg_turns": 11.4125,
+    "avg_turns": 11.2375,
     "turn_cap_hits": 0,
-    "failed_asks": 362,
+    "failed_asks": 351,
     "post_leak_book_steals": 142,
-    "post_leak_steal_rate": 39.226519337016576,
-    "queen_inference_games": 39,
-    "queen_inference_rate": 48.75,
+    "post_leak_steal_rate": 40.45584045584046,
+    "queen_inference_games": 38,
+    "queen_inference_rate": 47.5,
     "sample_trajectories": {
       "total_worlds": [
         4674,
@@ -475,42 +475,42 @@
     "roles": [
       {
         "role": "Epistemic_d2_lp2",
-        "win_rate": 34.375,
-        "win_ci95": 9.914657589981728,
-        "avg_books": 1.225,
-        "books_ci95": 0.24648411251340116,
-        "avg_move_ms": 438.8423271025161
+        "win_rate": 31.875,
+        "win_ci95": 9.507807834097541,
+        "avg_books": 1.1375,
+        "books_ci95": 0.24591317161690127,
+        "avg_move_ms": 386.5747349225341
       },
       {
         "role": "Epistemic_d1_lp2",
-        "win_rate": 43.75,
-        "win_ci95": 10.033685353455724,
-        "avg_books": 1.4625,
-        "books_ci95": 0.20903750950426772,
-        "avg_move_ms": 114.84245920309968
+        "win_rate": 40.625,
+        "win_ci95": 9.79903080650507,
+        "avg_books": 1.4,
+        "books_ci95": 0.20803553737312905,
+        "avg_move_ms": 218.2656178519377
       },
       {
         "role": "Heuristic",
-        "win_rate": 13.125,
-        "win_ci95": 6.862159470235059,
-        "avg_books": 0.8375,
-        "books_ci95": 0.16145923771354173,
-        "avg_move_ms": 0.011040852547100768
+        "win_rate": 18.125,
+        "win_ci95": 7.547633022379024,
+        "avg_books": 0.9875,
+        "books_ci95": 0.16900077709356204,
+        "avg_move_ms": 0.01891404181049111
       },
       {
         "role": "Random",
-        "win_rate": 8.75,
-        "win_ci95": 5.918382112997017,
+        "win_rate": 9.375,
+        "win_ci95": 5.936008306956213,
         "avg_books": 0.475,
-        "books_ci95": 0.1596847765070336,
-        "avg_move_ms": 0.006605441987729904
+        "books_ci95": 0.15188099105233008,
+        "avg_move_ms": 0.010492724199958194
       }
     ],
-    "avg_turns": 10.25,
+    "avg_turns": 10.4,
     "turn_cap_hits": 0,
-    "failed_asks": 277,
-    "post_leak_book_steals": 126,
-    "post_leak_steal_rate": 45.48736462093863,
+    "failed_asks": 288,
+    "post_leak_book_steals": 139,
+    "post_leak_steal_rate": 48.26388888888889,
     "queen_inference_games": 32,
     "queen_inference_rate": 40.0,
     "sample_trajectories": {
@@ -524,7 +524,7 @@
         27,
         15,
         15,
-        13,
+        5,
         5,
         3
       ],
@@ -601,42 +601,42 @@
     "roles": [
       {
         "role": "Epistemic_A",
-        "win_rate": 14.375,
-        "win_ci95": 10.510427514542949,
+        "win_rate": 13.125,
+        "win_ci95": 9.766569582522637,
         "avg_books": 0.725,
         "books_ci95": 0.22178755138356604,
-        "avg_move_ms": 396.37881309352537
+        "avg_move_ms": 750.7992190242346
       },
       {
         "role": "Epistemic_B",
-        "win_rate": 9.375,
-        "win_ci95": 8.539027109358477,
-        "avg_books": 0.8,
-        "books_ci95": 0.26445570614532127,
-        "avg_move_ms": 137.4586585386679
+        "win_rate": 14.375,
+        "win_ci95": 9.907384418989759,
+        "avg_books": 0.725,
+        "books_ci95": 0.2529132312950482,
+        "avg_move_ms": 265.93565195194117
       },
       {
         "role": "Epistemic_C",
-        "win_rate": 30.625,
-        "win_ci95": 14.306018434964301,
+        "win_rate": 24.375,
+        "win_ci95": 13.069120362567713,
         "avg_books": 1.05,
-        "books_ci95": 0.30550152125182534,
-        "avg_move_ms": 34.653023530742814
+        "books_ci95": 0.3287956266475637,
+        "avg_move_ms": 55.559903339275884
       },
       {
         "role": "Epistemic_D",
-        "win_rate": 45.625,
-        "win_ci95": 15.483982108071453,
-        "avg_books": 1.425,
-        "books_ci95": 0.29681346123319735,
-        "avg_move_ms": 3.875796469476293
+        "win_rate": 48.125,
+        "win_ci95": 15.53360243109046,
+        "avg_books": 1.5,
+        "books_ci95": 0.31385118145797075,
+        "avg_move_ms": 6.343977295645428
       }
     ],
-    "avg_turns": 9.475,
+    "avg_turns": 9.575,
     "turn_cap_hits": 0,
-    "failed_asks": 117,
-    "post_leak_book_steals": 55,
-    "post_leak_steal_rate": 47.008547008547005,
+    "failed_asks": 118,
+    "post_leak_book_steals": 54,
+    "post_leak_steal_rate": 45.76271186440678,
     "queen_inference_games": 10,
     "queen_inference_rate": 25.0,
     "sample_trajectories": {
@@ -647,9 +647,9 @@
         478,
         111,
         190,
-        29,
-        14,
-        10
+        34,
+        17,
+        12
       ],
       "player_worlds": {
         "0": [
@@ -659,7 +659,7 @@
           24,
           5,
           7,
-          4,
+          1,
           1,
           1
         ],
@@ -692,7 +692,7 @@
           21,
           3,
           4,
-          1,
+          3,
           1,
           1
         ]
