@@ -1,0 +1,708 @@
+[
+  {
+    "matchup": "1. Epistemic (d=1) vs 3 Random",
+    "num_games": 80,
+    "rotate_seats": true,
+    "roles": [
+      {
+        "role": "Epistemic_d1_lp2",
+        "win_rate": 51.875,
+        "win_ci95": 9.619037278467994,
+        "avg_books": 1.6125,
+        "books_ci95": 0.20477773532802815,
+        "avg_move_ms": 183.62354738923
+      },
+      {
+        "role": "Random_1",
+        "win_rate": 19.375,
+        "win_ci95": 7.291619409129562,
+        "avg_books": 0.9375,
+        "books_ci95": 0.15726353557087913,
+        "avg_move_ms": 0.010311702623012219
+      },
+      {
+        "role": "Random_2",
+        "win_rate": 18.75,
+        "win_ci95": 7.473021096169705,
+        "avg_books": 0.8375,
+        "books_ci95": 0.16882084541934167,
+        "avg_move_ms": 0.010091190587082598
+      },
+      {
+        "role": "Random_3",
+        "win_rate": 10.0,
+        "win_ci95": 5.622108258102363,
+        "avg_books": 0.6125,
+        "books_ci95": 0.15784224418904116,
+        "avg_move_ms": 0.010575757496002498
+      }
+    ],
+    "avg_turns": 11.525,
+    "turn_cap_hits": 0,
+    "failed_asks": 349,
+    "post_leak_book_steals": 137,
+    "post_leak_steal_rate": 39.25501432664756,
+    "queen_inference_games": 49,
+    "queen_inference_rate": 61.25000000000001,
+    "sample_trajectories": {
+      "total_worlds": [
+        4674,
+        2073,
+        1135,
+        478,
+        142,
+        46,
+        39,
+        21,
+        21,
+        6,
+        6
+      ],
+      "player_worlds": {
+        "0": [
+          393,
+          226,
+          102,
+          24,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1": [
+          393,
+          276,
+          143,
+          46,
+          17,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "2": [
+          517,
+          226,
+          111,
+          37,
+          17,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "3": [
+          393,
+          160,
+          161,
+          21,
+          13,
+          4,
+          3,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "seat_labels": [
+        "Epistemic_d1_lp2",
+        "Random_1",
+        "Random_2",
+        "Random_3"
+      ]
+    }
+  },
+  {
+    "matchup": "2. Epistemic (d=1) vs 3 Heuristic",
+    "num_games": 80,
+    "rotate_seats": true,
+    "roles": [
+      {
+        "role": "Epistemic_d1_lp2",
+        "win_rate": 49.375,
+        "win_ci95": 10.089378658215812,
+        "avg_books": 1.5125,
+        "books_ci95": 0.17431238327217408,
+        "avg_move_ms": 121.98668189199235
+      },
+      {
+        "role": "Heuristic_1",
+        "win_rate": 16.25,
+        "win_ci95": 6.924161970039535,
+        "avg_books": 0.95,
+        "books_ci95": 0.1739851586861304,
+        "avg_move_ms": 0.011301686590945537
+      },
+      {
+        "role": "Heuristic_2",
+        "win_rate": 18.125,
+        "win_ci95": 7.843827190855239,
+        "avg_books": 0.775,
+        "books_ci95": 0.15583174145715503,
+        "avg_move_ms": 0.011953804262346872
+      },
+      {
+        "role": "Heuristic_3",
+        "win_rate": 16.25,
+        "win_ci95": 7.349999999999999,
+        "avg_books": 0.7625,
+        "books_ci95": 0.16070453074674543,
+        "avg_move_ms": 0.012762826277401435
+      }
+    ],
+    "avg_turns": 11.275,
+    "turn_cap_hits": 0,
+    "failed_asks": 353,
+    "post_leak_book_steals": 134,
+    "post_leak_steal_rate": 37.960339943342774,
+    "queen_inference_games": 40,
+    "queen_inference_rate": 50.0,
+    "sample_trajectories": {
+      "total_worlds": [
+        4674,
+        2073,
+        1135,
+        478,
+        111,
+        190,
+        34,
+        21,
+        14,
+        9
+      ],
+      "player_worlds": {
+        "0": [
+          393,
+          226,
+          189,
+          24,
+          5,
+          7,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1": [
+          393,
+          276,
+          138,
+          46,
+          5,
+          7,
+          2,
+          1,
+          1,
+          1
+        ],
+        "2": [
+          517,
+          226,
+          111,
+          37,
+          10,
+          7,
+          2,
+          2,
+          1,
+          1
+        ],
+        "3": [
+          393,
+          160,
+          82,
+          21,
+          3,
+          4,
+          3,
+          2,
+          1,
+          1
+        ]
+      },
+      "seat_labels": [
+        "Epistemic_d1_lp2",
+        "Heuristic_1",
+        "Heuristic_2",
+        "Heuristic_3"
+      ]
+    }
+  },
+  {
+    "matchup": "3. Epistemic (lp=0) vs 3 Heuristic",
+    "num_games": 80,
+    "rotate_seats": true,
+    "roles": [
+      {
+        "role": "Epistemic_d1_lp0",
+        "win_rate": 45.625,
+        "win_ci95": 10.194264567063735,
+        "avg_books": 1.4375,
+        "books_ci95": 0.17378852819345,
+        "avg_move_ms": 85.24626386797001
+      },
+      {
+        "role": "Heuristic_1",
+        "win_rate": 20.0,
+        "win_ci95": 7.7181030003525235,
+        "avg_books": 1.05,
+        "books_ci95": 0.17744444664618167,
+        "avg_move_ms": 0.012123349641549028
+      },
+      {
+        "role": "Heuristic_2",
+        "win_rate": 16.25,
+        "win_ci95": 7.553922193558066,
+        "avg_books": 0.725,
+        "books_ci95": 0.15188099105233008,
+        "avg_move_ms": 0.013042076095134589
+      },
+      {
+        "role": "Heuristic_3",
+        "win_rate": 18.125,
+        "win_ci95": 7.843827190855239,
+        "avg_books": 0.7875,
+        "books_ci95": 0.16239768931136575,
+        "avg_move_ms": 0.012376412707500352
+      }
+    ],
+    "avg_turns": 11.5125,
+    "turn_cap_hits": 0,
+    "failed_asks": 367,
+    "post_leak_book_steals": 139,
+    "post_leak_steal_rate": 37.87465940054496,
+    "queen_inference_games": 41,
+    "queen_inference_rate": 51.24999999999999,
+    "sample_trajectories": {
+      "total_worlds": [
+        4674,
+        2073,
+        1135,
+        478,
+        111,
+        190,
+        34,
+        21,
+        14,
+        9
+      ],
+      "player_worlds": {
+        "0": [
+          393,
+          226,
+          189,
+          24,
+          5,
+          7,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1": [
+          393,
+          276,
+          138,
+          46,
+          5,
+          7,
+          2,
+          1,
+          1,
+          1
+        ],
+        "2": [
+          517,
+          226,
+          111,
+          37,
+          10,
+          7,
+          2,
+          2,
+          1,
+          1
+        ],
+        "3": [
+          393,
+          160,
+          82,
+          21,
+          3,
+          4,
+          3,
+          2,
+          1,
+          1
+        ]
+      },
+      "seat_labels": [
+        "Epistemic_d1_lp0",
+        "Heuristic_1",
+        "Heuristic_2",
+        "Heuristic_3"
+      ]
+    }
+  },
+  {
+    "matchup": "4. Epistemic (d=2) vs 3 Heuristic",
+    "num_games": 80,
+    "rotate_seats": true,
+    "roles": [
+      {
+        "role": "Epistemic_d2_lp2",
+        "win_rate": 52.8125,
+        "win_ci95": 9.938338273695711,
+        "avg_books": 1.5625,
+        "books_ci95": 0.1702549744621693,
+        "avg_move_ms": 405.82980281085685
+      },
+      {
+        "role": "Heuristic_1",
+        "win_rate": 14.0625,
+        "win_ci95": 6.276257344150253,
+        "avg_books": 0.9375,
+        "books_ci95": 0.16846040551965943,
+        "avg_move_ms": 0.009846152542005446
+      },
+      {
+        "role": "Heuristic_2",
+        "win_rate": 15.9375,
+        "win_ci95": 7.3056082963100275,
+        "avg_books": 0.725,
+        "books_ci95": 0.15188099105233008,
+        "avg_move_ms": 0.010266304383074621
+      },
+      {
+        "role": "Heuristic_3",
+        "win_rate": 17.1875,
+        "win_ci95": 7.375476679510281,
+        "avg_books": 0.775,
+        "books_ci95": 0.16344700685736926,
+        "avg_move_ms": 0.009921579897452733
+      }
+    ],
+    "avg_turns": 11.4125,
+    "turn_cap_hits": 0,
+    "failed_asks": 362,
+    "post_leak_book_steals": 142,
+    "post_leak_steal_rate": 39.226519337016576,
+    "queen_inference_games": 39,
+    "queen_inference_rate": 48.75,
+    "sample_trajectories": {
+      "total_worlds": [
+        4674,
+        2073,
+        1135,
+        478,
+        111,
+        190,
+        34,
+        21,
+        14,
+        9
+      ],
+      "player_worlds": {
+        "0": [
+          393,
+          226,
+          189,
+          24,
+          5,
+          7,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1": [
+          393,
+          276,
+          138,
+          46,
+          5,
+          7,
+          2,
+          1,
+          1,
+          1
+        ],
+        "2": [
+          517,
+          226,
+          111,
+          37,
+          10,
+          7,
+          2,
+          2,
+          1,
+          1
+        ],
+        "3": [
+          393,
+          160,
+          82,
+          21,
+          3,
+          4,
+          3,
+          2,
+          1,
+          1
+        ]
+      },
+      "seat_labels": [
+        "Epistemic_d2_lp2",
+        "Heuristic_1",
+        "Heuristic_2",
+        "Heuristic_3"
+      ]
+    }
+  },
+  {
+    "matchup": "5. Mixed Table (d2, d1, Heur, Rand)",
+    "num_games": 80,
+    "rotate_seats": true,
+    "roles": [
+      {
+        "role": "Epistemic_d2_lp2",
+        "win_rate": 34.375,
+        "win_ci95": 9.914657589981728,
+        "avg_books": 1.225,
+        "books_ci95": 0.24648411251340116,
+        "avg_move_ms": 438.8423271025161
+      },
+      {
+        "role": "Epistemic_d1_lp2",
+        "win_rate": 43.75,
+        "win_ci95": 10.033685353455724,
+        "avg_books": 1.4625,
+        "books_ci95": 0.20903750950426772,
+        "avg_move_ms": 114.84245920309968
+      },
+      {
+        "role": "Heuristic",
+        "win_rate": 13.125,
+        "win_ci95": 6.862159470235059,
+        "avg_books": 0.8375,
+        "books_ci95": 0.16145923771354173,
+        "avg_move_ms": 0.011040852547100768
+      },
+      {
+        "role": "Random",
+        "win_rate": 8.75,
+        "win_ci95": 5.918382112997017,
+        "avg_books": 0.475,
+        "books_ci95": 0.1596847765070336,
+        "avg_move_ms": 0.006605441987729904
+      }
+    ],
+    "avg_turns": 10.25,
+    "turn_cap_hits": 0,
+    "failed_asks": 277,
+    "post_leak_book_steals": 126,
+    "post_leak_steal_rate": 45.48736462093863,
+    "queen_inference_games": 32,
+    "queen_inference_rate": 40.0,
+    "sample_trajectories": {
+      "total_worlds": [
+        4674,
+        2073,
+        1135,
+        478,
+        114,
+        66,
+        27,
+        15,
+        15,
+        13,
+        5,
+        3
+      ],
+      "player_worlds": {
+        "0": [
+          393,
+          226,
+          189,
+          87,
+          8,
+          8,
+          4,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1": [
+          393,
+          276,
+          138,
+          46,
+          4,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "2": [
+          517,
+          226,
+          111,
+          63,
+          5,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "3": [
+          393,
+          160,
+          82,
+          50,
+          17,
+          7,
+          4,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "seat_labels": [
+        "Epistemic_d2_lp2",
+        "Epistemic_d1_lp2",
+        "Heuristic",
+        "Random"
+      ]
+    }
+  },
+  {
+    "matchup": "6. Epistemic vs Epistemic (4-Way)",
+    "num_games": 40,
+    "rotate_seats": false,
+    "roles": [
+      {
+        "role": "Epistemic_A",
+        "win_rate": 14.375,
+        "win_ci95": 10.510427514542949,
+        "avg_books": 0.725,
+        "books_ci95": 0.22178755138356604,
+        "avg_move_ms": 396.37881309352537
+      },
+      {
+        "role": "Epistemic_B",
+        "win_rate": 9.375,
+        "win_ci95": 8.539027109358477,
+        "avg_books": 0.8,
+        "books_ci95": 0.26445570614532127,
+        "avg_move_ms": 137.4586585386679
+      },
+      {
+        "role": "Epistemic_C",
+        "win_rate": 30.625,
+        "win_ci95": 14.306018434964301,
+        "avg_books": 1.05,
+        "books_ci95": 0.30550152125182534,
+        "avg_move_ms": 34.653023530742814
+      },
+      {
+        "role": "Epistemic_D",
+        "win_rate": 45.625,
+        "win_ci95": 15.483982108071453,
+        "avg_books": 1.425,
+        "books_ci95": 0.29681346123319735,
+        "avg_move_ms": 3.875796469476293
+      }
+    ],
+    "avg_turns": 9.475,
+    "turn_cap_hits": 0,
+    "failed_asks": 117,
+    "post_leak_book_steals": 55,
+    "post_leak_steal_rate": 47.008547008547005,
+    "queen_inference_games": 10,
+    "queen_inference_rate": 25.0,
+    "sample_trajectories": {
+      "total_worlds": [
+        4674,
+        2073,
+        1135,
+        478,
+        111,
+        190,
+        29,
+        14,
+        10
+      ],
+      "player_worlds": {
+        "0": [
+          393,
+          226,
+          189,
+          24,
+          5,
+          7,
+          4,
+          1,
+          1
+        ],
+        "1": [
+          393,
+          276,
+          138,
+          46,
+          5,
+          7,
+          2,
+          1,
+          1
+        ],
+        "2": [
+          517,
+          226,
+          111,
+          37,
+          10,
+          7,
+          2,
+          1,
+          1
+        ],
+        "3": [
+          393,
+          160,
+          82,
+          21,
+          3,
+          4,
+          1,
+          1,
+          1
+        ]
+      },
+      "seat_labels": [
+        "Epistemic_A",
+        "Epistemic_B",
+        "Epistemic_C",
+        "Epistemic_D"
+      ]
+    }
+  }
+]

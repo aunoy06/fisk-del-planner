@@ -4,7 +4,7 @@ from abc import ABC, abstractmethod
 import random
 from typing import List, Optional, Tuple
 from src.epistemic_model import EpistemicModel
-from src.game_engine import GameState, NUM_PLAYERS, NUM_RANKS
+from src.game_engine import GameState
 from src.planner import Move, choose_best_move, get_legal_moves
 
 
@@ -61,9 +61,7 @@ class HeuristicAgent(BaseAgent):
         scored_moves: List[Tuple[float, Move]] = []
 
         for target_idx, rank_idx in legal_moves:
-            # Prefer ranks where we already hold a pair (2 cards)
             rank_score = 3.0 if own_hand[rank_idx] == 2 else 1.0
-            # Prefer targeting opponents holding more cards
             target_hand_size = sum(actual_state[target_idx])
             total_score = rank_score + (0.5 * target_hand_size)
             scored_moves.append((total_score, (target_idx, rank_idx)))
@@ -77,16 +75,33 @@ class EpistemicAgent(BaseAgent):
     """
     DEL Epistemic Planning Agent:
     Uses the shared EpistemicModel M = (S, pi, K_1..K_4) and bounded lookahead search
-    to maximize book expectations while minimizing information leaks to opponents.
+    to maximize book expectations while accounting for information leaks to opponents.
     """
 
-    def __init__(self, agent_id: int, depth: int = 1):
-        super().__init__(agent_id, name=f"Epistemic_d{depth}_P{agent_id}")
+    def __init__(
+        self,
+        agent_id: int,
+        depth: int = 1,
+        leak_penalty: float = 2.0,
+        simulate_opponent_reply: bool = False,
+        label: Optional[str] = None,
+    ):
+        tag = label or f"Epistemic_d{depth}_lp{leak_penalty:g}"
+        super().__init__(agent_id, name=f"{tag}_P{agent_id}")
         self.depth = depth
+        self.leak_penalty = leak_penalty
+        self.simulate_opponent_reply = simulate_opponent_reply
 
     def select_move(
         self, model: Optional[EpistemicModel], actual_state: GameState
     ) -> Optional[Move]:
         if model is None:
             raise ValueError("EpistemicAgent requires a valid EpistemicModel.")
-        return choose_best_move(model, actual_state, self.agent_id, depth=self.depth)
+        return choose_best_move(
+            model,
+            actual_state,
+            self.agent_id,
+            depth=self.depth,
+            leak_penalty=self.leak_penalty,
+            simulate_opponent_reply=self.simulate_opponent_reply,
+        )
